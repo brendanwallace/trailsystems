@@ -4,3 +4,4 @@ notebooks/archive/
 writing/
 .ipynb_checkpoints
 tmp.gif
+.DS_Store
