@@ -2,3 +2,5 @@ data/
 archived_code/
 notebooks/archive/
 writing/
+.ipynb_checkpoints
+tmp.gif
