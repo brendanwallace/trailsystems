@@ -32,12 +32,3 @@ for analysis and figures.
 ### notebooks
 
 Jupyter notebooks that run analyses and produce plots used for the main figures in the paper.
-
-## System Requirements
-
-## Installation Guide
-
-## Demo
-
-## Instructions for Use
-
