@@ -5,3 +5,4 @@ writing/
 .ipynb_checkpoints
 tmp.gif
 .DS_Store
+.idea
